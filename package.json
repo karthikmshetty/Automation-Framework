@@ -1,0 +1,19 @@
+{
+  "name": "playwright-practice",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "playwright:run:all_tests":"npx cross-env Base_URL=https://demoqa.com npx playwright test",
+    "playwright:run:smoke_tests":"npx cross-env Base_URL=https://demoqa.com npx playwright test --grep '@smoke'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.0",
+    "allure-playwright": "^3.3.3",
+    "cross-env": "^10.0.0"
+  }
+}
